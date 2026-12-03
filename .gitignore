@@ -2,3 +2,4 @@
 .*.swo
 tags
 __pycache__
+.DS_Store
